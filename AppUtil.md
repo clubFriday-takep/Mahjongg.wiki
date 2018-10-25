@@ -4,8 +4,8 @@
 * 参照方法
 <br>App.Util
 * returns
-	* getRandom
-	* objectSort
-	* scaling
-	* colorAddToCd
-	* colorCdToAdd
+	* getRandom(function)
+	* objectSort(function)
+	* scaling(function)
+	* colorAddToCd(function)
+	* colorCdToAdd(function)
