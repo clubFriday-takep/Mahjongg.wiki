@@ -12,8 +12,13 @@
 <br>萬子・筒子・索子・字牌の全種類を１つずつ持つ。
 	* Tileオブジェクト
 		* 変数
-			* id(String)：group+numの値、Tileを一意に特定可能。
-			* name(String)：Tileの名前。一萬など。
-			* group(String)：Tileのグループ識別子。萬子(m)、筒子(p)、索子(s)、字牌(j)
-			* num(Number)：Tileの数値。一萬なら１。東西南北白發中は１～７を割り当て。
-			* sort(Number)：萬子１～９、筒子１～９、索子１～９、東西南北白發中の順に１～３１を割り当て。
+			* id(String)
+			<br>group+numの値、Tileを一意に特定可能。
+			* name(String)
+			<br>Tileの名前。一萬など。
+			* group(String)
+			<br>Tileのグループ識別子。萬子(m)、筒子(p)、索子(s)、字牌(j)
+			* num(Number)
+			<br>Tileの数値。一萬なら１。東西南北白發中は１～７を割り当て。
+			* sort(Number)
+			<br>萬子１～９、筒子１～９、索子１～９、東西南北白發中の順に１～３１を割り当て。
