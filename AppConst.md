@@ -4,8 +4,8 @@
 * 参照方法
 	* App.Const
 * returns
-	* TILES
-	* getTileInfo
+	* TILES(Array)
+	* getTileInfo(function)
 * TILES
 	* 概要
 <br>Tileオブジェクトを予め複数持つ配列。
