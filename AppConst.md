@@ -22,3 +22,4 @@
 			<br>Tileの数値。一萬なら１。東西南北白發中は１～７を割り当て。
 			* sort(Number)
 			<br>萬子１～９、筒子１～９、索子１～９、東西南北白發中の順に１～３１を割り当て。
+https://github.com/clubFriday-takep/Mahjongg/projects/1#column-3668752
