@@ -4,4 +4,8 @@
 * 参照方法
 <br>App.Util
 * returns
-	* 
+	* getRandom
+	* objectSort
+	* scaling
+	* colorAddToCd
+	* colorCdToAdd
