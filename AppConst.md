@@ -1,4 +1,6 @@
 ### AppConst
+* 概要
+<br>定数を管理するクラス
 * 参照方法
 	* App.Const
 * returns
@@ -10,3 +12,8 @@
 <br>萬子・筒子・索子・字牌の全種類を１つずつ持つ。
 	* Tileオブジェクト
 		* 変数
+			* id(String)：group+numの値、Tileを一意に特定可能。
+			* name(String)：Tileの名前。一萬など。
+			* group(String)：Tileのグループ識別子。萬子(m)、筒子(p)、索子(s)、字牌(j)
+			* num(Number)：
+			* sort(Number)：
