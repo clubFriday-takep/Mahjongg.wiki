@@ -9,3 +9,19 @@
 	* scaling(function)
 	* colorAddToCd(function)
 	* colorCdToAdd(function)
+* getRandom(function)
+	* 概要
+	　最小値と最大値の間のランダムな値を返却するメソッド。
+	* 引数
+		* min(integer)
+		* max(integer)
+	* returns
+		* random(integer)
+* getRandom(function)
+	* 概要
+	　最小値と最大値の間のランダムな値を返却するメソッド。
+	* 引数
+		* min(integer)
+		* max(integer)
+	* returns
+		* random(integer)
