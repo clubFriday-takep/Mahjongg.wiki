@@ -1,28 +1,28 @@
-* [[HOME]]
-	* [[このアプリについて]] 
-	* [[ソースの説明]]
-		* index.html
-		* ai.html
-		* js
-			* App.js
-			* AppAi.js
-			* AppAiHandler.js
-			* AppAiKitai.js
-			* AppAiKoritsu.js
-			* AppAiNaki.js
-			* AppAiReach.js
-			* AppAiTaikyokukan.js
-			* AppBa.js
-			* AppConst.js
-			* AppDealer.js
-			* AppKawa.js
-			* AppMain.js
-			* AppModals.js
-			* AppPlayer.js
-			* AppUserHandler.js
-			* AppUtil.js
-			* AppYama.js
-			* Settings.js
-			* SvgView.js
+- [[HOME]]
+<br>-  [[このアプリについて]] 
+<br>-  [[ソースの説明]]
+<br>--  index.html
+<br>--  ai.html
+<br>--  js
+<br>---  App.js
+<br>---  AppAi.js
+<br>---  AppAiHandler.js
+<br>---  AppAiKitai.js
+<br>---  AppAiKoritsu.js
+<br>---  AppAiNaki.js
+<br>---  AppAiReach.js
+<br>---  AppAiTaikyokukan.js
+<br>---  AppBa.js
+<br>---  AppConst.js
+<br>---  AppDealer.js
+<br>---  AppKawa.js
+<br>---  AppMain.js
+<br>---  AppModals.js
+<br>---  AppPlayer.js
+<br>---  AppUserHandler.js
+<br>---  AppUtil.js
+<br>---  AppYama.js
+<br>---  Settings.js
+<br>---  SvgView.js
 
-* [サイドバーを編集](https://github.com/clubFriday-takep/Mahjongg/wiki/_Sidebar/_edit)
+<br>[サイドバーを編集](https://github.com/clubFriday-takep/Mahjongg/wiki/_Sidebar/_edit)
