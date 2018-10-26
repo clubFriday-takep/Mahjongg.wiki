@@ -11,17 +11,18 @@
 	* colorCdToAdd(function)
 * getRandom(function)
 	* 概要
-	　最小値と最大値の間のランダムな値を返却するメソッド。
+	　<br>最小値と最大値の間のランダムな値を返却するメソッド。
 	* 引数
 		* min(integer)
 		* max(integer)
 	* returns
 		* random(integer)
-* getRandom(function)
+* objectSort(function)
 	* 概要
-	　最小値と最大値の間のランダムな値を返却するメソッド。
+	　<br>任意のオブジェクト配列を指定のキーでソートするメソッド。
 	* 引数
-		* min(integer)
-		* max(integer)
+		* data(Array<object>)
+		* key(string)
+		* order(string)：'asc'(昇順)のみ指定可能、なにも指定しない・そのほかの場合は降順
 	* returns
-		* random(integer)
+		* data(Array<object>)：ソート後のオブジェクト
